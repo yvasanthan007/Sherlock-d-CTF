@@ -5,4 +5,4 @@ Cracked it. The ZIP password was STPANCRAS, and watson_note.txt contained a fina
 
 The photo's GPS metadata pinpoints St Pancras — but the note specifies the terminal where journeys cross the Channel, which is the St Pancras International Eurostar terminal (the part of the station built for cross‑Channel rail travel to Europe).
 
-sherlockdgdg{STPANCRAS_10} - flag found
+[---------------sherlockdgdg{STPANCRAS_10}-----------------] - flag found
